@@ -1,0 +1,14 @@
+[
+    {
+      "id": "actu-001",
+      "date": "2024-08-15",
+      "title": "Congés d'été",
+      "description": "Le cabinet sera fermé pour congés du 1er au 20 Août. Reprise des consultations le 21 Août."
+    },
+    {
+      "id": "actu-002",
+      "date": "2024-07-10",
+      "title": "Nouvel Article Disponible",
+      "description": "Un nouvel article sur la gestion du stress parental est disponible dans la section Articles."
+    }
+  ]

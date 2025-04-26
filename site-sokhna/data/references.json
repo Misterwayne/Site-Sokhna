@@ -1,0 +1,26 @@
+[
+    {
+      "id": 1,
+      "name": "SFPEADA",
+      "logo": "/logos/sfpeada.png",
+      "link": "#" 
+    },
+    {
+      "id": 2,
+      "name": "Fédération des Systémiciens en Protection de l'Enfance",
+      "logo": "/logos/logofspe.jpg",
+      "link": "#" 
+    },
+    {
+      "id": 3,
+      "name": "Mémoire Traumatique et Victimologie",
+      "logo": "/logos/memoire_traumatique.png",
+      "link": "#" 
+    },
+    {
+        "id": 4,
+        "name": "Familles et Thérapies",
+        "logo": "/logos/families_et_therapies.png",
+        "link": "#" 
+    }
+  ]
