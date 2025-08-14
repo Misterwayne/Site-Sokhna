@@ -11,7 +11,7 @@ export default function MainLayout({
   return (
     <Box display="flex" flexDirection="column" minHeight="100vh">
        <Navbar /> {/* Render Navbar at the top */}
-       <Box as="main" flex="1" width="100%" bg={"pink.700"}> {/* Main content area takes remaining height */}
+       <Box as="main" flex="1" width="100%" bg={"white.700"}> {/* Main content area takes remaining height */}
            {children} {/* Page content will be rendered here */}
        </Box>
        <Footer /> {/* Render Footer at the bottom */}
