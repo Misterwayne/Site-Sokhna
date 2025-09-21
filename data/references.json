@@ -1,0 +1,30 @@
+[
+    {
+      "id": 1,
+      "name": "Mémoire Traumatique et Victimologie",
+      "title": "Vice-présidente",
+      "logo": "/logos/memoire_traumatique.png",
+      "link": "https://memoiretraumatique.org" 
+    },
+    {
+      "id": 2,
+      "name": "Familles et Thérapies",
+      "title": "Coordinatrice-co-fondatrice",
+      "logo": "/logos/families_et_therapies.png",
+      "link": "#" 
+    },
+    {
+      "id": 3,
+      "name": "SFPEADA",
+      "title": "Membre",
+      "logo": "/logos/sfpeada.png",
+      "link": "https://sfpeada.fr/" 
+    },
+    {
+      "id": 4,
+      "name": "FSPE",
+      "title": "Présidente et co-fondatrice",
+      "logo": "/logos/logofspe.jpg",
+      "link": "#" 
+    }
+  ]
